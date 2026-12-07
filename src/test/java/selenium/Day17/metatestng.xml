@@ -1,0 +1,23 @@
+<suite name="MySuite">
+    <test name="MetaGroupTest">
+
+        <groups>
+            <!-- define the meta group -->
+            <define name="quick">
+                <include name="smoke"/>
+                <include name="sanity"/>
+            </define>
+
+            <!-- run the meta group -->
+            <run>
+                <exclude name="quick"/>
+            </run>
+        </groups>
+
+        <classes>
+            <class name="selenium.Day17.Meta"/>
+        </classes>
+
+    </test>
+</suite>
+
